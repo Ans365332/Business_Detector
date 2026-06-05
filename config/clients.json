@@ -1,0 +1,14 @@
+[
+  {
+    "client": "Restaurant Client",
+    "postcode": "302001",
+    "category": "restaurant"
+  },
+
+
+  {
+        "client": "Cafe Jaipur",
+        "postcode": "302001",
+        "category": "cafe"
+  }
+]
